@@ -9,9 +9,9 @@ Based in Cameroon · open to remote work.
 
 ## Tech stack
 
-**Frontend:** TypeScript · React · Next.js · Tailwind CSS
-**Backend:** Python · FastAPI · Node.js · REST APIs · Directus
-**Data & AI:** Pandas · Jupyter · SQL / PostgreSQL · TensorFlow.js · MediaPipe · Gemini API
+**Frontend:** TypeScript · React · Next.js · Tailwind CSS <br>
+**Backend:** Python · FastAPI · Node.js · REST APIs · Directus <br>
+**Data Analytics** ·Pandas ·Tableau ·Google Sheets ·Excel· SQL / PostgreSQL <br>
 **Tools:** Git · GitHub · Bash · Linux · Stripe
 
 ## Featured projects
